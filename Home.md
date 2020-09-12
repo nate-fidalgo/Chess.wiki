@@ -24,4 +24,9 @@ String wherethekingis = r.getKing​(1) ; //this gets the king piece where its l
 </code>
 </pre>
 <br>
+
+Screenshot of chess program
+<br>
+![ReplayChess picture!](https://github.com/nate-fidalgo/chess/blob/master/docs/ChessProgramPic.png)
+
 Hope this simple description helps more to come eventually...
