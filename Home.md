@@ -31,9 +31,10 @@ Screenshot of chess program
 
 <br>
 
-Here is the board configuration for the most moves for a particular player which is currently known to be 216
+Board configuration for the most moves a player has currently known to be 216
+<br>
 Below is the GUI board picture of that configuration that obtains 216 along with the` r.allPossibleMoves​(...) ;` list of all the different 
-moves
+moves for it
 <br>
 <img src="https://github.com/nate-fidalgo/chess/blob/master/docs/MostPossibleMoveChessGame.png" >
 <br>
