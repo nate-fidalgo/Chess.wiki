@@ -1,4 +1,4 @@
-This wiki is about show developers and interested people how to uses this java chess project functions
+This wiki is about showing developers and interested people how to uses this java chess project functions
 
 In your main class do the below
 <br>
@@ -23,4 +23,5 @@ String pieces[] = r.getPieces​(1) ; // to get all the piece other then king of
 String wherethekingis = r.getKing​(1) ; //this gets the king piece where its location is for player 1
 </code>
 </pre>
-
+<br>
+Hope this simple description helps more to come eventually...
